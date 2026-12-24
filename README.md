@@ -1,16 +1,17 @@
-## Hi there 👋
+# Good evening, I'm Harrison-Mason88 🌱
 
-<!--
-**Harrison-Mason88/Harrison-Mason88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student who big on street photography
 
-Here are some ideas to get you started:
+Just building things.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I'm into:** APIs, clean code and debugging
+
+**Languages:** Learning Bulgarian & Portuguese
+
+**Things I build with:** PHP, Python, Go & Rust, Python & PyTorch, Go & Docker, TypeScript & Node.js, Python, Lua
+
+**Off the clock:** I have a folder called misc that I never open.
+
+**Quick intro:** Computer engineering student · Python, Go & Rust.
+
+That's all for now — have a great day.
